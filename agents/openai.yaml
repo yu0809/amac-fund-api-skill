@@ -1,0 +1,7 @@
+interface:
+  display_name: "AMAC Fund API"
+  short_description: "通过中基协公示官方接口批量拉取私募基金备案与管理人检索结果"
+  default_prompt: "Use $amac-fund-api to pull official AMAC private fund filing results by API instead of visual pagination."
+
+policy:
+  allow_implicit_invocation: true
